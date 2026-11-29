@@ -1,17 +1,17 @@
 {
- "version": "v20261117-0925",
- "checked_at": "2026-11-17T09:25:00+08:00",
- "checked_at_utc": "2026-11-17T01:25:36+00:00",
+ "version": "v20261129-2252",
+ "checked_at": "2026-11-29T22:52:28+08:00",
+ "checked_at_utc": "2026-11-29T14:53:06+00:00",
  "repo": "DreamEditor/wang-tv-subs",
  "counts": {
   "channels": 60,
   "lines": 82,
-  "sites": 5,
+  "sites": 7,
   "channels_ok": 16,
   "channels_switched": 0,
   "channels_degraded_or_down": 5,
   "channels_unverified_vantage": 40,
-  "sites_ok": 3,
+  "sites_ok": 4,
   "sites_checked": 10
  },
  "policy": {
@@ -23,7 +23,7 @@
  },
  "rollback": false,
  "warnings": [
-  "only 3 healthy site(s) < 5 -> keeping previous published list (5 sites)",
+  "demoted sites: zuid, wujin, piaoling",
   "40 channel(s) only reachable from a specific ISP network; left untouched (not judged from this vantage point)"
  ],
  "live": [
@@ -36,7 +36,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 5,
+   "ms": 266,
    "tries": 2,
    "status": "unverified"
   },
@@ -49,7 +49,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 5,
+   "ms": 266,
    "tries": 2,
    "status": "unverified"
   },
@@ -62,7 +62,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 5,
+   "ms": 266,
    "tries": 2,
    "status": "unverified"
   },
@@ -75,7 +75,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 264,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -88,7 +88,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 263,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -101,7 +101,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 5,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -114,7 +114,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 6,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -127,7 +127,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 264,
+   "ms": 266,
    "tries": 2,
    "status": "unverified"
   },
@@ -140,7 +140,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 264,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -153,7 +153,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 7,
+   "ms": 266,
    "tries": 2,
    "status": "unverified"
   },
@@ -166,7 +166,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 219,
+   "ms": 277,
    "tries": 2,
    "status": "unverified"
   },
@@ -179,7 +179,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 219,
+   "ms": 275,
    "tries": 2,
    "status": "unverified"
   },
@@ -192,7 +192,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 220,
+   "ms": 276,
    "tries": 2,
    "status": "unverified"
   },
@@ -205,7 +205,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 220,
+   "ms": 275,
    "tries": 2,
    "status": "unverified"
   },
@@ -218,7 +218,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 218,
+   "ms": 275,
    "tries": 2,
    "status": "unverified"
   },
@@ -231,14 +231,14 @@
    "error": null,
    "segments": [
     {
-     "url": "http://gmxw.7766.org:808/hls/169/17954436307503.ts",
+     "url": "http://gmxw.7766.org:808/hls/169/19039689769911.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "http://gmxw.7766.org:808/hls/169/17954441225397.ts",
+     "url": "http://gmxw.7766.org:808/hls/169/19039694786960.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -246,7 +246,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 11768,
+   "ms": 17885,
    "tries": 1,
    "status": "ok"
   },
@@ -259,7 +259,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 4,
+   "ms": 276,
    "tries": 2,
    "status": "unverified"
   },
@@ -272,14 +272,14 @@
    "error": null,
    "segments": [
     {
-     "url": "U5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-6668579-1-hls.ts",
+     "url": "U5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-6849451-1-hls.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "U5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-6668580-1-hls.ts",
+     "url": "U5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-6849452-1-hls.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -287,7 +287,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 3472,
+   "ms": 5120,
    "tries": 1,
    "status": "ok"
   },
@@ -315,7 +315,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 2633,
+   "ms": 3322,
    "tries": 1,
    "status": "ok"
   },
@@ -328,7 +328,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 4,
+   "ms": 276,
    "tries": 2,
    "status": "unverified"
   },
@@ -341,14 +341,14 @@
    "error": null,
    "segments": [
     {
-     "url": "esource-dfl.bestv.cn/material/6b920aedc3acb159165b20284279005a/2026/0831/video/5c8fce46b642415780865cef7a332521-00134.ts",
+     "url": "esource-dfl.bestv.cn/material/6b920aedc3acb159165b20284279005a/2026/1103/video/46ffc9cb2d2343a9ab401459d27fa927-00173.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "esource-dfl.bestv.cn/material/6b920aedc3acb159165b20284279005a/2026/0831/video/5c8fce46b642415780865cef7a332521-00135.ts",
+     "url": "esource-dfl.bestv.cn/material/6b920aedc3acb159165b20284279005a/2026/1103/video/46ffc9cb2d2343a9ab401459d27fa927-00174.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -356,7 +356,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 3747,
+   "ms": 4260,
    "tries": 1,
    "status": "ok"
   },
@@ -369,7 +369,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 235,
+   "ms": 274,
    "tries": 2,
    "status": "unverified"
   },
@@ -382,7 +382,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 236,
+   "ms": 274,
    "tries": 2,
    "status": "unverified"
   },
@@ -395,7 +395,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 235,
+   "ms": 273,
    "tries": 2,
    "status": "unverified"
   },
@@ -408,14 +408,14 @@
    "error": null,
    "segments": [
     {
-     "url": "http://gmxw.7766.org:808/hls/40/17954439168597.ts",
+     "url": "http://gmxw.7766.org:808/hls/40/19039690195216.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "http://gmxw.7766.org:808/hls/40/17954444230831.ts",
+     "url": "http://gmxw.7766.org:808/hls/40/19039695195332.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -423,7 +423,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 8839,
+   "ms": 18325,
    "tries": 1,
    "status": "ok"
   },
@@ -436,7 +436,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 230,
+   "ms": 274,
    "tries": 2,
    "status": "unverified"
   },
@@ -449,7 +449,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 231,
+   "ms": 275,
    "tries": 2,
    "status": "unverified"
   },
@@ -462,7 +462,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 250,
+   "ms": 4,
    "tries": 2,
    "status": "unverified"
   },
@@ -475,7 +475,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 249,
+   "ms": 4,
    "tries": 2,
    "status": "unverified"
   },
@@ -488,7 +488,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 249,
+   "ms": 4,
    "tries": 2,
    "status": "unverified"
   },
@@ -497,11 +497,11 @@
    "group": "卫视",
    "url": "http://111.59.139.82:11888/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
    "switched_to": null,
-   "fails": 48,
+   "fails": 78,
    "error": "playlist:timeout",
    "segments": [],
    "bytes": 0,
-   "ms": 15015,
+   "ms": 15002,
    "tries": 2,
    "status": "down"
   },
@@ -514,14 +514,14 @@
    "error": null,
    "segments": [
     {
-     "url": "https://event.pull.hebtv.com/live/live101-598280064.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000",
+     "url": "https://event.pull.hebtv.com/live/live101-598637829.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "https://event.pull.hebtv.com/live/live101-598280065.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000",
+     "url": "https://event.pull.hebtv.com/live/live101-598637830.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -529,7 +529,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 2909,
+   "ms": 4361,
    "tries": 1,
    "status": "ok"
   },
@@ -542,7 +542,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 3,
+   "ms": 280,
    "tries": 2,
    "status": "unverified"
   },
@@ -555,7 +555,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 3,
+   "ms": 280,
    "tries": 2,
    "status": "unverified"
   },
@@ -568,7 +568,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 3,
+   "ms": 281,
    "tries": 2,
    "status": "unverified"
   },
@@ -581,7 +581,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 216,
+   "ms": 8,
    "tries": 2,
    "status": "unverified"
   },
@@ -594,7 +594,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 215,
+   "ms": 8,
    "tries": 2,
    "status": "unverified"
   },
@@ -607,7 +607,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 216,
+   "ms": 7,
    "tries": 2,
    "status": "unverified"
   },
@@ -620,7 +620,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 24,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -633,7 +633,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 24,
+   "ms": 264,
    "tries": 2,
    "status": "unverified"
   },
@@ -646,7 +646,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 24,
+   "ms": 265,
    "tries": 2,
    "status": "unverified"
   },
@@ -659,7 +659,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 242,
+   "ms": 15,
    "tries": 2,
    "status": "unverified"
   },
@@ -672,7 +672,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 243,
+   "ms": 15,
    "tries": 2,
    "status": "unverified"
   },
@@ -685,7 +685,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 243,
+   "ms": 15,
    "tries": 2,
    "status": "unverified"
   },
@@ -698,7 +698,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 4,
+   "ms": 3,
    "tries": 2,
    "status": "unverified"
   },
@@ -711,27 +711,27 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 4,
+   "ms": 3,
    "tries": 2,
    "status": "unverified"
   },
   {
    "name": "西藏卫视",
    "group": "卫视",
-   "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
    "switched_to": null,
    "fails": 0,
    "error": null,
    "segments": [
     {
-     "url": "http://112.27.5.218:9901/tsfile/live/live_111_1_19626219.ts?key=txiptv&key2=19626219",
+     "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh/1795963943035.ts?domain=pili-live-hls-zdzz-tv.zzxwcm.cn",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "http://112.27.5.218:9901/tsfile/live/live_111_1_19626220.ts?key=txiptv&key2=19626220",
+     "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh/1795963947256.ts?domain=pili-live-hls-zdzz-tv.zzxwcm.cn",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -739,7 +739,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 6607,
+   "ms": 16289,
    "tries": 1,
    "status": "ok"
   },
@@ -752,7 +752,7 @@
    "error": "vantage:dns-unresolvable",
    "segments": [],
    "bytes": 0,
-   "ms": 3,
+   "ms": 12,
    "tries": 2,
    "status": "unverified"
   },
@@ -761,11 +761,11 @@
    "group": "美国电视",
    "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
    "switched_to": null,
-   "fails": 157,
+   "fails": 187,
    "error": "variant:http-404",
    "segments": [],
    "bytes": 0,
-   "ms": 48,
+   "ms": 63,
    "tries": 2,
    "status": "down"
   },
@@ -774,26 +774,11 @@
    "group": "美国电视",
    "url": "https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8",
    "switched_to": null,
-   "fails": 58,
-   "error": "http-404",
-   "segments": [
-    {
-     "url": "https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/20240429T074721/master_3000/00386/master_3000_09866.ts",
-     "status": 404,
-     "bytes": 0,
-     "error": "http-404",
-     "ok": false
-    },
-    {
-     "url": "https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/20240429T074721/master_3000/00386/master_3000_09867.ts",
-     "status": 404,
-     "bytes": 0,
-     "error": "http-404",
-     "ok": false
-    }
-   ],
+   "fails": 88,
+   "error": "playlist:http-400",
+   "segments": [],
    "bytes": 0,
-   "ms": 199,
+   "ms": 21,
    "tries": 2,
    "status": "down"
   },
@@ -806,14 +791,14 @@
    "error": null,
    "segments": [
     {
-     "url": "https://lgeu-xumoent-nbcnn-hhq2u.fast.nbcuni.com/live/master_5/00612/master_5_09252.ts",
+     "url": "https://lgeu-xumoent-nbcnn-hhq2u.fast.nbcuni.com/live/master_5/00628/master_5_07775.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "https://lgeu-xumoent-nbcnn-hhq2u.fast.nbcuni.com/live/master_5/00612/master_5_09253.ts",
+     "url": "https://lgeu-xumoent-nbcnn-hhq2u.fast.nbcuni.com/live/master_5/00628/master_5_07776.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -821,7 +806,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 325,
+   "ms": 340,
    "tries": 1,
    "status": "ok"
   },
@@ -834,14 +819,14 @@
    "error": null,
    "segments": [
     {
-     "url": "/liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-2/Source-USTV-10000-1-slxdlg-BP-HD-4-86X4McEAF4SL/21707648.ts",
+     "url": "/liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-2/Source-USTV-10000-1-slxdlg-BP-HD-4-86X4McEAF4SL/21816726.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "/liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-2/Source-USTV-10000-1-slxdlg-BP-HD-4-86X4McEAF4SL/21707649.ts",
+     "url": "/liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-2/Source-USTV-10000-1-slxdlg-BP-HD-4-86X4McEAF4SL/21816727.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -849,7 +834,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 213,
+   "ms": 335,
    "tries": 1,
    "status": "ok"
   },
@@ -862,14 +847,14 @@
    "error": null,
    "segments": [
     {
-     "url": "https://247wlive.foxweather.com/stream/index_1280x720_012456__10048256.ts",
+     "url": "https://247wlive.foxweather.com/stream/index_1280x720_145224__10322838.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "https://247wlive.foxweather.com/stream/index_1280x720_012500__10048257.ts",
+     "url": "https://247wlive.foxweather.com/stream/index_1280x720_145228__10322839.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -877,7 +862,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 1539,
+   "ms": 550,
    "tries": 1,
    "status": "ok"
   },
@@ -886,11 +871,11 @@
    "group": "孟加拉电视",
    "url": "https://stream.ottplus.live/live/jamuna_tv_abr/index.m3u8",
    "switched_to": null,
-   "fails": 22,
+   "fails": 52,
    "error": "playlist:http-404",
    "segments": [],
    "bytes": 0,
-   "ms": 688,
+   "ms": 813,
    "tries": 2,
    "status": "down"
   },
@@ -903,14 +888,14 @@
    "error": null,
    "segments": [
     {
-     "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/2026/11/17/01/24/58-09920.ts",
+     "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/2026/11/29/14/52/15-09600.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/2026/11/17/01/25/08-09350.ts",
+     "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/2026/11/29/14/52/25-09599.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -918,7 +903,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 3542,
+   "ms": 4548,
    "tries": 1,
    "status": "ok"
   },
@@ -927,11 +912,11 @@
    "group": "孟加拉电视",
    "url": "https://stream.ottplus.live/live/channel_24_abr/index.m3u8",
    "switched_to": null,
-   "fails": 22,
+   "fails": 52,
    "error": "playlist:http-404",
    "segments": [],
    "bytes": 0,
-   "ms": 672,
+   "ms": 820,
    "tries": 2,
    "status": "down"
   },
@@ -944,14 +929,14 @@
    "error": null,
    "segments": [
     {
-     "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est_2_24214169.ts?m=1650059836",
+     "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est_2_24395654.ts?m=1650059836",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est_2_24214170.ts?m=1650059836",
+     "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est_2_24395655.ts?m=1650059836",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -959,7 +944,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 175,
+   "ms": 324,
    "tries": 1,
    "status": "ok"
   },
@@ -972,14 +957,14 @@
    "error": null,
    "segments": [
     {
-     "url": "https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg_720_high/02818/tg_720_high_00082.ts",
+     "url": "https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg_720_high/00398/tg_720_high_00015.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg_720_high/02818/tg_720_high_00083.ts",
+     "url": "https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg_720_high/00398/tg_720_high_00016.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -987,7 +972,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 710,
+   "ms": 738,
    "tries": 1,
    "status": "ok"
   },
@@ -1000,14 +985,14 @@
    "error": null,
    "segments": [
     {
-     "url": ".net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL-avc1_2500000=10002-begin=3748082816226667-dur=100000000-seq=37480829.ts",
+     "url": ".net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL-avc1_2500000=10002-begin=3758935316226667-dur=100000000-seq=37589354.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": ".net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL-avc1_2500000=10002-begin=3748082916226667-dur=100000000-seq=37480830.ts",
+     "url": ".net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL-avc1_2500000=10002-begin=3758935416226667-dur=100000000-seq=37589355.ts",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -1015,7 +1000,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 2196,
+   "ms": 1623,
    "tries": 1,
    "status": "ok"
   },
@@ -1028,14 +1013,14 @@
    "error": null,
    "segments": [
     {
-     "url": "1830.playouts.now.amagi.tv%2F1080p%2Fseg_0829141.ts&seen-ad=1&seg_id=829141&user_id=b88e65f6-e225-11f1-b1f4-c667e6d5271f",
+     "url": "-1830.playouts.now.amagi.tv%2F1080p%2Fseg_0074356.ts&seen-ad=1&seg_id=74356&user_id=8304a51b-ec04-11f1-aed1-c6cc60414a1a",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "1830.playouts.now.amagi.tv%2F1080p%2Fseg_0829142.ts&seen-ad=1&seg_id=829142&user_id=b88e65f6-e225-11f1-b1f4-c667e6d5271f",
+     "url": "-1830.playouts.now.amagi.tv%2F1080p%2Fseg_0074357.ts&seen-ad=1&seg_id=74357&user_id=8304a51b-ec04-11f1-aed1-c6cc60414a1a",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -1043,7 +1028,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 1192,
+   "ms": 537,
    "tries": 1,
    "status": "ok"
   },
@@ -1056,14 +1041,14 @@
    "error": null,
    "segments": [
     {
-     "url": "opkids-lggb-xyy5k.amagi.tv%2F1080p%2Fseg_0827746.ts&seen-ad=1&seg_id=827746&user_id=b8cdae45-e225-11f1-a1d1-a2c92f8bd60d",
+     "url": "popkids-lggb-xyy5k.amagi.tv%2F1080p%2Fseg_0074098.ts&seen-ad=1&seg_id=74098&user_id=831fb299-ec04-11f1-a503-c28c824bf99f",
      "status": 200,
      "bytes": 65536,
      "error": null,
      "ok": true
     },
     {
-     "url": "opkids-lggb-xyy5k.amagi.tv%2F1080p%2Fseg_0827747.ts&seen-ad=1&seg_id=827747&user_id=b8cdae45-e225-11f1-a1d1-a2c92f8bd60d",
+     "url": "popkids-lggb-xyy5k.amagi.tv%2F1080p%2Fseg_0074099.ts&seen-ad=1&seg_id=74099&user_id=831fb299-ec04-11f1-a503-c28c824bf99f",
      "status": 200,
      "bytes": 65536,
      "error": null,
@@ -1071,7 +1056,7 @@
     }
    ],
    "bytes": 131072,
-   "ms": 1897,
+   "ms": 1021,
    "tries": 1,
    "status": "ok"
   }
@@ -1082,7 +1067,7 @@
    "name": "魔都资源",
    "fails": 0,
    "error": null,
-   "ms": 375,
+   "ms": 1037,
    "note": "list=3 media=m3u8",
    "tries": 1,
    "status": "ok"
@@ -1092,7 +1077,7 @@
    "name": "360资源",
    "fails": 0,
    "error": null,
-   "ms": 2417,
+   "ms": 2798,
    "note": "list=3 media=m3u8",
    "tries": 1,
    "status": "ok"
@@ -1100,19 +1085,19 @@
   {
    "key": "baidu",
    "name": "百度资源",
-   "fails": 9,
+   "fails": 1,
    "error": "media:http-403",
-   "ms": 1852,
+   "ms": 2189,
    "note": "",
    "tries": 2,
-   "status": "demoted"
+   "status": "fail"
   },
   {
    "key": "zuid",
    "name": "最大资源",
-   "fails": 24,
+   "fails": 54,
    "error": "media:http-403",
-   "ms": 131,
+   "ms": 488,
    "note": "",
    "tries": 2,
    "status": "demoted"
@@ -1120,9 +1105,9 @@
   {
    "key": "wujin",
    "name": "无尽资源",
-   "fails": 24,
+   "fails": 54,
    "error": "media:http-403",
-   "ms": 145,
+   "ms": 352,
    "note": "",
    "tries": 2,
    "status": "demoted"
@@ -1130,19 +1115,19 @@
   {
    "key": "maoyan",
    "name": "猫眼资源",
-   "fails": 2,
-   "error": "media:tls",
-   "ms": 2129,
-   "note": "",
+   "fails": 0,
+   "error": null,
+   "ms": 1518,
+   "note": "list=1 media=m3u8",
    "tries": 2,
-   "status": "demoted"
+   "status": "ok"
   },
   {
    "key": "piaoling",
    "name": "飘零资源",
-   "fails": 59,
+   "fails": 89,
    "error": "api:http-403",
-   "ms": 62,
+   "ms": 79,
    "note": "",
    "tries": 2,
    "status": "demoted"
@@ -1150,29 +1135,29 @@
   {
    "key": "bfzy",
    "name": "暴风资源",
-   "fails": 62,
+   "fails": 1,
    "error": "media:http-404",
-   "ms": 645,
+   "ms": 422,
    "note": "",
    "tries": 2,
-   "status": "demoted"
+   "status": "fail"
   },
   {
    "key": "liangzi",
    "name": "量子资源",
-   "fails": 4,
+   "fails": 1,
    "error": "media:http-404",
-   "ms": 1576,
+   "ms": 2769,
    "note": "",
    "tries": 2,
-   "status": "demoted"
+   "status": "fail"
   },
   {
    "key": "ddys",
    "name": "低端影视",
    "fails": 0,
    "error": null,
-   "ms": 359,
+   "ms": 178,
    "note": "spider.js 9155B",
    "tries": 1,
    "status": "ok"
@@ -1181,17 +1166,17 @@
  "pages": {
   "url_base": "https://dreameditor.github.io/wang-tv-subs",
   "match": true,
-  "attempts": 1,
+  "attempts": 2,
   "m3u": {
    "http": "200",
-   "remote_sha256": "850d35dae4397a9be985d2b2a70fecfe763fd9e06450856db291b86ac2fe4eee",
-   "local_sha256": "850d35dae4397a9be985d2b2a70fecfe763fd9e06450856db291b86ac2fe4eee"
+   "remote_sha256": "8dfef535714312b17953efa4b3c5fb6f2bebf9d012289c4035b0047cee44a0d1",
+   "local_sha256": "8dfef535714312b17953efa4b3c5fb6f2bebf9d012289c4035b0047cee44a0d1"
   },
   "tvbox": {
    "http": "200",
-   "remote_sha256": "3a07c91e2ebca3d6c4655bfb59d34a5d1123a51cdb7310d9aff73965cd96b9c7",
-   "local_sha256": "3a07c91e2ebca3d6c4655bfb59d34a5d1123a51cdb7310d9aff73965cd96b9c7"
+   "remote_sha256": "951316e3098229acde766f0f8f312436fca908649f8010ec74713ee8b5e131f0",
+   "local_sha256": "951316e3098229acde766f0f8f312436fca908649f8010ec74713ee8b5e131f0"
   },
-  "checked_at": "2026-11-16T14:29:59+00:00"
+  "checked_at": "2026-11-29T04:59:47+00:00"
  }
 }
