@@ -1166,7 +1166,7 @@
  "pages": {
   "url_base": "https://dreameditor.github.io/wang-tv-subs",
   "match": true,
-  "attempts": 2,
+  "attempts": 1,
   "m3u": {
    "http": "200",
    "remote_sha256": "8dfef535714312b17953efa4b3c5fb6f2bebf9d012289c4035b0047cee44a0d1",
@@ -1177,6 +1177,6 @@
    "remote_sha256": "951316e3098229acde766f0f8f312436fca908649f8010ec74713ee8b5e131f0",
    "local_sha256": "951316e3098229acde766f0f8f312436fca908649f8010ec74713ee8b5e131f0"
   },
-  "checked_at": "2026-11-29T04:59:47+00:00"
+  "checked_at": "2026-11-29T14:53:28+00:00"
  }
 }
