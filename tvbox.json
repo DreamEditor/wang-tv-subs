@@ -51,10 +51,19 @@
    "filterable": 1
   },
   {
-   "key": "360",
-   "name": "360资源",
+   "key": "zuid",
+   "name": "最大资源",
    "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "wujin",
+   "name": "无尽资源",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -64,15 +73,6 @@
    "name": "猫眼资源",
    "type": 1,
    "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "liangzi",
-   "name": "量子资源",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
